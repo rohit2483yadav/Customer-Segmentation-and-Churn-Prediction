@@ -71,7 +71,6 @@ customer-churn-prediction/
 ├── Telco_customer_churn.xlsx
 ├── cbsotproject1.py
 ├── README.md
-└── requirements.txt
 ```
 
 ## Installation
@@ -83,12 +82,6 @@ git clone https://github.com/yourusername/customer-churn-prediction.git
 ```
 
 Install the required packages:
-
-```bash
-pip install -r requirements.txt
-```
-
-or
 
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn openpyxl
